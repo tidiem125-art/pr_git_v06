@@ -10,6 +10,6 @@ def rect_perim(a: float, b: float) -> float:
 
 if __name__ == "__main__":
     res = rect_area(5, 3)
-    print(res)
+    print(f"Площадь прямоугольника: {res}")
     perim = rect_perim(5, 3)
     print(perim)
