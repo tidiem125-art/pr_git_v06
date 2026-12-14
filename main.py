@@ -3,6 +3,13 @@ def rect_area(a: float, b: float) -> float:
     return a * b
 
 
+def rect_perim(a: float, b: float) -> float:
+    """Возвращает периметр прямоугольника со сторонами a и b."""
+    return 2 * (a + b)
+
+
 if __name__ == "__main__":
     res = rect_area(5, 3)
     print(res)
+    perim = rect_perim(5, 3)
+    print(perim)
